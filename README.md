@@ -7,7 +7,7 @@ Gioco musicale da tavolo nel browser: parte una canzone misteriosa e la metti ne
 - Oltre 6.000 canzoni dalle classifiche di fine anno di Italia, Stati Uniti, Regno Unito, Francia, Spagna e Germania, più le classifiche statunitensi di R&B e hip hop, rap e musica latina (fonti: Wikipedia, FIMI, Billboard, Official Charts, SNEP, PROMUSICAE, hitparadeitalia.it). Generi degli artisti da Wikidata e MusicBrainz.
 - Il tavolo sceglie le classifiche e i generi da cui pescare; mazzo su misura per età, tre livelli di difficoltà, gettoni e sfide.
 - Audio dal player incorporato di Spotify: canzoni intere se nel browser si è entrati in Spotify, altrimenti anteprime di 30 secondi.
-- Si gioca su PC, TV o telefono; c'è una guida con un round di prova (pulsante «?»).
+- Si gioca su PC, TV o telefono, con cinque grafiche a scelta dal menu in testata; quella di base, il Registratore, ha un tema chiaro e uno scuro. Le regole e un round di prova stanno dietro il pulsante «?».
 - Si gioca anche da soli, a vite, con un record da battere.
 
 ## Dati e privacy
